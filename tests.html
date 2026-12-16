@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>اختبارات نافس التدريبية</title>
+<style>:root{
+  --bg:#f1f5f4; --surface:#ffffff; --ink:#14282b; --muted:#566d70; --line:#d3dfde;
+  --accent:#0f766e; --accent-ink:#ffffff; --accent-soft:#d5eeea;
+  --flag:#a84a00; --flag-soft:#fdebc8;
+  --good:#15803d; --good-soft:#dcf3e2; --bad:#b91c1c; --bad-soft:#fbe0e0;
+  --font-display:'Cairo','Tajawal',system-ui,sans-serif;
+  --font-body:'Tajawal','Cairo',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0d1a1c; --surface:#142427; --ink:#e6f1f0; --muted:#9bb4b6; --line:#27403f;
+    --accent:#3fc0b2; --accent-ink:#05201d; --accent-soft:#15403c;
+    --flag:#f2b24c; --flag-soft:#3a2d10;
+    --good:#5fd488; --good-soft:#123621; --bad:#f08080; --bad-soft:#3e1a1a; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0d1a1c; --surface:#142427; --ink:#e6f1f0; --muted:#9bb4b6; --line:#27403f;
+  --accent:#3fc0b2; --accent-ink:#05201d; --accent-soft:#15403c;
+  --flag:#f2b24c; --flag-soft:#3a2d10;
+  --good:#5fd488; --good-soft:#123621; --bad:#f08080; --bad-soft:#3e1a1a; color-scheme:dark;
+}
+
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:18px;line-height:1.7}
+.wrap{max-width:900px;margin:0 auto;padding:24px 16px 48px;display:grid;gap:16px}
+h1,h2{font-family:var(--font-display);margin:0}h1{font-size:1.9rem}h2{font-size:1.3rem;margin-bottom:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.lks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.lk{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);border:2px solid var(--line);border-radius:12px;padding:12px 16px;background:var(--bg)}
+.lk:hover,.lk:focus-visible{border-color:var(--accent);background:var(--accent-soft);outline:none}
+.lk span{color:var(--muted);font-size:.9rem}.muted{color:var(--muted)}.credit{display:grid;line-height:1.6}.credit b{font-family:var(--font-display);font-size:1.2rem;color:var(--accent)}.credit span{color:var(--muted);font-size:.95rem}
+</style></head><body><main class="wrap"><div class="credit"><b>مدارس أجيال الحديثة</b><span>أعده الأستاذ السعيد البيلي</span><span>مشرف القدرات والتحصيل الدراسي</span></div><div><h1>اختبارات نافس التدريبية</h1><p class="muted" style="margin:6px 0 0">اختر الصف ثم الاختبار. كل اختبار له رابط مستقل. نماذج تدريبية أعدّها المعلم وليست الاختبارات الرسمية.</p></div><section class="card"><h2>الصف الثالث الابتدائي</h2><div class="lks"><a class="lk" href="p3-test1.html"><b>الاختبار الأول</b><span>24 سؤالًا · 40 دقيقة</span></a><a class="lk" href="p3-test2.html"><b>الاختبار الثاني</b><span>24 سؤالًا · 40 دقيقة</span></a><a class="lk" href="p3-test3.html"><b>الاختبار الثالث</b><span>24 سؤالًا · 40 دقيقة</span></a><a class="lk" href="index.html"><b>اختبار سابق</b><span>30 سؤالًا · 45 دقيقة</span></a></div></section><section class="card"><h2>الصف السادس الابتدائي</h2><div class="lks"><a class="lk" href="p6-test1.html"><b>الاختبار الأول</b><span>24 سؤالًا · 40 دقيقة</span></a><a class="lk" href="p6-test2.html"><b>الاختبار الثاني</b><span>24 سؤالًا · 40 دقيقة</span></a><a class="lk" href="p6-test3.html"><b>الاختبار الثالث</b><span>24 سؤالًا · 40 دقيقة</span></a></div></section><section class="card"><h2>الصف الثالث المتوسط</h2><div class="lks"><a class="lk" href="m3-test1.html"><b>الاختبار الأول</b><span>24 سؤالًا · 40 دقيقة</span></a><a class="lk" href="m3-test2.html"><b>الاختبار الثاني</b><span>24 سؤالًا · 40 دقيقة</span></a><a class="lk" href="m3-test3.html"><b>الاختبار الثالث</b><span>24 سؤالًا · 40 دقيقة</span></a></div></section></main></body></html>
